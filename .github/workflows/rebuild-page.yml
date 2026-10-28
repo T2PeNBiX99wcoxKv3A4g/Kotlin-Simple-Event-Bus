@@ -11,3 +11,4 @@ permissions:
 jobs:
   rebuild:
     uses: T2PeNBiX99wcoxKv3A4g/Release-Workflows/.github/workflows/jvm_rebuild_maven_pages.yml@main
+    secrets: inherit

@@ -24,3 +24,4 @@ jobs:
     with:
       publish_maven: true
       update_readme: true
+    secrets: inherit
