@@ -12,6 +12,7 @@ on:
       - ".gitignore"
       - "LICENSE*"
       - ".github/workflows/dependabot-auto-merge.yml"
+      - ".github/**"
 
 permissions:
   contents: write
