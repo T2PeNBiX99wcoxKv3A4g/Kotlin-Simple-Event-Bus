@@ -1,5 +1,32 @@
 # Changelog
 
+## [0.4.9](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/compare/v0.4.8..v0.4.9) - 2026-12-14
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependabot)* Align the auto-merge caller with the shared definition - ([202d8d8](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/202d8d8a458479d3cea59d52a530d40f39435b3a))
+- Inherit secrets in reusable workflow calls - ([0f988ec](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/0f988ec48f3ec6bf36fef5d0de0a405d8b2749c5))
+
+### Action
+
+- Update version in `gradle.properties` and update `CHANGELOG.md` - ([f55de67](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/f55de67ec41423ae47f4994f1bc94ec185686af6))
+
+### Build
+
+- *(deps)* Bump kotlin from 2.4.21 to 2.5.0 - ([5e20fa4](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/5e20fa4999f6dc9c332bcf79dc0402c0a89bfc32))
+- *(deps)* Bump gradle-wrapper from 9.9.2 to 9.9.3 - ([4de78f7](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/4de78f77f3e2acdeb8b2777a9a0cf8e561b2ecc4))
+- *(deps)* Bump gradle-wrapper from 9.9.1 to 9.9.2 - ([214cd4b](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/214cd4b22b5ee61d758961b5270a0da646dbfb2e))
+- *(deps)* Bump gradle-wrapper from 9.9.0 to 9.9.1 - ([0da231f](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/0da231f5c1bacfca49e89c11982cdd80eb9135b5))
+- *(deps)* Bump gradle-wrapper from 9.8.2 to 9.9.0 - ([8400981](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/840098111c4d572bc4c46b7eed4a11697d31cd64))
+- *(deps)* Bump gradle-wrapper from 9.8.1 to 9.8.2 - ([de0c191](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/de0c191942e340461d27074552591cc6c2833618))
+- *(deps)* Bump gradle-wrapper from 9.8.0 to 9.8.1 - ([0fb101a](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/0fb101a3a8293b7c64af88c72408a8877806e81d))
+- *(deps)* Bump kotlin from 2.4.20 to 2.4.21 - ([430679a](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/430679aa4a001be4c7ebd145de4b072ea3f211b7))
+- *(deps)* Bump gradle-wrapper from 9.7.1 to 9.8.0 - ([ca211df](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/commit/ca211dfd937159ff2de67d4e25f0e50c5e5e0353))
+
+## New Contributors ❤️
+
+* @opencode-agent[bot] made their first contribution
+
 ## [0.4.8](https://github.com/T2PeNBiX99wcoxKv3A4g/Kotlin-Simple-Event-Bus/compare/v0.4.7..v0.4.8) - 2026-09-16
 
 ### Action
