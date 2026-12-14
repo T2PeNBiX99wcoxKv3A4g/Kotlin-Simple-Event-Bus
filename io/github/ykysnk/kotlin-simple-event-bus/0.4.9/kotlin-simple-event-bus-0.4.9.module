@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.ykysnk",
+    "module": "kotlin-simple-event-bus",
+    "version": "0.4.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlin-simple-event-bus-0.4.9.jar",
+          "url": "kotlin-simple-event-bus-0.4.9.jar",
+          "size": 130569,
+          "sha512": "2d2e8d0c9da4c04a0ba79936b776f4675158fb1f50111c2889d9f91615ee7286954def9e45603468d73288dcea0114daaf5b434f3925102c4130a9e3cb8e4e81",
+          "sha256": "ae51720e2b2543c28b3527130970d83099cf69bd34078dc27b483fef426a3c53",
+          "sha1": "a4a138722c82c430e81278e0807edd4346743edc",
+          "md5": "23dc133872834c374ce4ed2d02c8f483"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlin-simple-event-bus-0.4.9.jar",
+          "url": "kotlin-simple-event-bus-0.4.9.jar",
+          "size": 130569,
+          "sha512": "2d2e8d0c9da4c04a0ba79936b776f4675158fb1f50111c2889d9f91615ee7286954def9e45603468d73288dcea0114daaf5b434f3925102c4130a9e3cb8e4e81",
+          "sha256": "ae51720e2b2543c28b3527130970d83099cf69bd34078dc27b483fef426a3c53",
+          "sha1": "a4a138722c82c430e81278e0807edd4346743edc",
+          "md5": "23dc133872834c374ce4ed2d02c8f483"
+        }
+      ]
+    }
+  ]
+}
